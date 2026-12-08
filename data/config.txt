@@ -1,0 +1,16 @@
+# Configuration de demonstration (petit cas, affichage autorise)
+N=20
+NB_ROBOTS=5
+NB_ITERATIONS=50
+NB_OBSTACLES=15
+SEUIL_BLOCAGE=5
+GRAINE=42
+AFFICHAGE=1
+SEUIL=127
+
+# Parametres des executions paralleles et des tests
+THREADS=1,2,4,8
+PROCESSUS=1,2,4,8
+REPETITIONS=5
+TAILLE_BLOC=16
+TAILLES_IMAGES=256,512
